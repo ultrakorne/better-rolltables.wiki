@@ -1,10 +1,15 @@
 # Better RollTables
-You can find a page describing every BRT (better rolltable) feature divided by table type.
 
-*Work in progress*
-
-## All tables
-
-## Loot Tables
+[How to use Better RollTables in macros](https://github.com/ultrakorne/better-rolltables/wiki/API-for-macros-and-modules#how-to-roll-tables-from-macros)
 
 [FAQs](https://github.com/ultrakorne/better-rolltables/wiki/FAQ)
+
+
+## All tables
+*Work in progress*
+
+## Loot Tables
+*Work in progress*
+
+## Story Tables
+*Work in progress*
