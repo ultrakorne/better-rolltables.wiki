@@ -19,6 +19,12 @@ const table = game.tables.getName("Random NPC");
 game.betterTables.generateChatStory(table);
 ```
 
+How to roll a table as a Better table:
+```js
+const table = game.tables.getName("Random NPC");
+game.betterTables.betterTableRoll(table);
+```
+
 the above code works when your table is in the world. If you want to get a table from a compendium you need to have the code for that
 
 ## How to generate tables from compendia
