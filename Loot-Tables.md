@@ -52,3 +52,11 @@ other allowed commands are _@quantity_ (since text results do not have a formula
 
 ## Random scrolls
 
+If a scroll from the srd compendium is drawn from a table (currently dnd5e and pf2 are supported) a spell of the appropriate level is randomized and picked.
+The following table is included in the module (for dnd5e) and can be found inside the _Loot Table_ compendium.
+
+![howto picture 5](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/7.jpg)
+
+In the module option you can choose the compendium from which to randomly pick the spells from
+
+![howto picture 5](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/6.jpg)
