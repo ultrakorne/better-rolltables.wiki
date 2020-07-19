@@ -60,3 +60,7 @@ The following table is included in the module (for dnd5e) and can be found insid
 In the module option you can choose the compendium from which to randomly pick the spells from
 
 ![howto picture 5](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/6.jpg)
+
+The scrolls will have the name of the spell and will appear as follow
+
+![howto picture 5](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/8.jpg)
