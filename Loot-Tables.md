@@ -30,4 +30,24 @@ Note **(B)**, we are using overlapping results to draw from 2 table when we roll
 Clicking **(C)** the Generate Loot button will create or add to a loot actor called "shop" (as configured in the table)
 Clicking **(D)** Will roll the loot and link it in chat.
 
-## How to Roll Currency
+### Currency
+In the field **(E)** you can define a list of currencies that are always added when rolling the table (it is added only once, no matter the amounts of roll set)
+the syntax is `formula[currency]` in a comma separated list
+```
+100*1d6[gp],4d4+4[sp]
+```
+is a valid currency list.
+It is also possible to define additional currencies as table results, with the following syntax:
+![howto picture 4](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/4.jpg)
+please NOTE the additional curly braces.
+
+### Advanced syntax
+![howto picture 5](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/5.jpg)
+
+**(A)** is an example of simple item setup, using table links to entities in compendia or world and just setting the roll formula amount to get 1d20 or +1 Arrows.
+
+Setting a table result as text **(B)** allows you to create items on the fly (they dont need to exist as items in the world) and randomize some of their properties. In this example an item Herb is created with a value of 25. _@price_ lets you setup a formula to randomize the price of the item created.
+other allowed commands are _@quantity_ (since text results do not have a formula field this allow to create more than 1 item per result) and _@weight_
+
+## Random scrolls
+
