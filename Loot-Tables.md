@@ -1,11 +1,11 @@
 ## First steps
 To create a Loot RollTable change the _better table type_ to "**Loot Table**"
 
-![howto picture 1](img/loot/1.jpg)
+![howto picture 1](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/1.jpg)
 
 ## Loot table options overview
 
-![howto picture 2](img/loot/2.jpg)
+![howto picture 2](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/2.jpg)
 
 In the currency loot field **(A)** you can specify some currency that is always rolled, no matter the table result. See below the section on how to roll currency.
 
@@ -18,7 +18,7 @@ Field **(C)** "Add loot to actor" is the name of the actor to use. If left empty
 
 Let's do a table, where we roll 1d4, if we get 1 we want to roll 1d4+1 times on another table for potions, if we get 2-4 we want to roll multiple times in 2 different tables, items and scrolls.
 
-![howto picture 3](img/loot/3.jpg)
+![howto picture 3](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/3.jpg)
 
 In the field marked with **(A)** you can set a formula that indicate how many times to roll if this result is drawn.
 To link a table you can drag and drop the table entity on top of the results, you can both link tables that are in the world or inside compendia.
