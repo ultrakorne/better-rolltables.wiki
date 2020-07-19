@@ -39,6 +39,7 @@ the syntax is `formula[currency]` in a comma separated list
 is a valid currency list.
 It is also possible to define additional currencies as table results, with the following syntax:
 ![howto picture 4](https://github.com/ultrakorne/better-rolltables/blob/master/img/loot/4.jpg)
+
 please NOTE the additional curly braces.
 
 ### Advanced syntax
