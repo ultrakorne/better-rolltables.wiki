@@ -7,6 +7,16 @@ const table = game.tables.getName("Loot Table");
 game.betterTables.generateChatLoot(table);
 ```
 
+How to roll a table that is inside a compendium
+```js
+(async () => {
+const contents = await game.packs.get("name.of.the.compendium").getContent();
+const table = contents.find(i => i.name === `Treasure Hoard: Challenge 11-16`);
+game.betterTables.generateLoot(table);
+})()
+```
+
+
 How to roll loot and populate an Actor:
 ```js
 const table = game.tables.getName("Loot Table");
