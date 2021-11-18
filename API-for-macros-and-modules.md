@@ -4,14 +4,21 @@ You can create a macro using the API provided by better rolltables.
 The API offers the following methods (WIP not complete)
 
 * `roll(tableEntity)`
-* `betterTableRoll(tableEntity)`
+* `betterTableRoll(tableEntity,options)`
 * `generateChatStory()`
 * `createTableFromCompendium(tableName, compendium, weightPredicateObject)`
+* `generateLoot(tableEntity,options)`
+* `generateChatLoot(tableEntity,options)`
 * `addLootToSelectedToken(tableEntity, token, options)`
 * `rollCompendiumAsRolltable(compendium)`
 
+The `options` Argument is optional.
+
 You can check the [better-tables.js](https://github.com/ultrakorne/better-rolltables/blob/master/scripts/better-tables.js)
 for all available methods.
+
+See the [options page](https://github.com/ultrakorne/better-rolltables/wiki/Options-Argument-for-API-methods) for optional
+arguments.
 
 ## Roll tables from macros
 Available from _Better RollTables_ v1.1
@@ -30,7 +37,24 @@ Currently the actor is taken from the loot table.
 const table = game.tables.getName("Loot Table");
 game.betterTables.generateLoot(table);
 ```
+### Populate a token with Loot
 
+With #141 support for a token argument was added to `addLootToSelectedToken ()`.
+This allows macros or other modules to give a single token or an array of tokens to the method to be used.
+
+As a fallback the there still is a check for currently controlled tokens.
+The `[options](https://github.com/ultrakorne/better-rolltables/wiki/Options-Argument-for-API-methods)` argument currently has no effect on the method.
+
+## Example
+
+Where `token` is either a token or an array of tokens (like `canvas.tokens.controlled`).
+
+```javascript
+const name = 'myLootRolltable',
+          rolltable = game.tables.getName(name);
+
+game.betterTables.addLootToSelectedToken(rolltable, token);
+```
 ### Roll a story table:
 ```js
 const table = game.tables.getName("Random NPC");
